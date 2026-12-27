@@ -1,0 +1,129 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bethany Korean UMC//Website KO//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+X-WR-CALNAME:베다니 한인연합감리교회
+X-WR-TIMEZONE:America/New_York
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:sunday-first@bethanykumc.org
+DTSTAMP:20261227T094108Z
+DTSTART;TZID=America/New_York:20270103T090000
+DURATION:PT1H
+SUMMARY:베다니 1부 예배
+RRULE:FREQ=WEEKLY;BYDAY=SU
+LOCATION:대예배실(웨슬리 채플)\, 8971 Chapel Ave\, Ellicott City\,
+  MD 21043
+URL:https://bakcine1-boop.github.io/bethanykumc/worship/
+END:VEVENT
+BEGIN:VEVENT
+UID:sunday-second@bethanykumc.org
+DTSTAMP:20261227T094108Z
+DTSTART;TZID=America/New_York:20270103T110000
+DURATION:PT1H
+SUMMARY:베다니 2부 예배
+RRULE:FREQ=WEEKLY;BYDAY=SU
+LOCATION:대예배실(웨슬리 채플)\, 8971 Chapel Ave\, Ellicott City\,
+  MD 21043
+DESCRIPTION:유튜브 생중계 https://www.youtube.com/@bethanykumc/live
+URL:https://bakcine1-boop.github.io/bethanykumc/worship/
+END:VEVENT
+BEGIN:VEVENT
+UID:sunday-english@bethanykumc.org
+DTSTAMP:20261227T094108Z
+DTSTART;TZID=America/New_York:20261227T133000
+DURATION:PT1H
+SUMMARY:베다니 영어예배
+RRULE:FREQ=WEEKLY;BYDAY=SU
+LOCATION:아펜젤러 채플\, 8971 Chapel Ave\, Ellicott City\, MD 21043
+URL:https://bakcine1-boop.github.io/bethanykumc/worship/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-20261227-year-end-sunday-worship-1@bethanykumc.org
+DTSTAMP:20261227T094108Z
+DTSTART;TZID=America/New_York:20261227T090000
+DURATION:PT1H
+SUMMARY:송년주일 예배 (1부 예배)
+LOCATION:대예배실(웨슬리 채플)\, 8971 Chapel Ave\, Ellicott City\,
+  MD 21043
+URL:https://bakcine1-boop.github.io/bethanykumc/news/#events
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-20261227-year-end-sunday-worship-2@bethanykumc.org
+DTSTAMP:20261227T094108Z
+DTSTART;TZID=America/New_York:20261227T110000
+DURATION:PT1H
+SUMMARY:송년주일 예배 (2부 예배)
+LOCATION:대예배실(웨슬리 채플)\, 8971 Chapel Ave\, Ellicott City\,
+  MD 21043
+DESCRIPTION:유튜브 생중계 https://www.youtube.com/@bethanykumc/live
+URL:https://bakcine1-boop.github.io/bethanykumc/news/#events
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-20261231-new-year-s-eve-watch-night-service-wesle@bethanykumc.org
+DTSTAMP:20261227T094108Z
+DTSTART;TZID=America/New_York:20261231T233000
+DURATION:PT1H
+SUMMARY:송구영신예배
+LOCATION:8971 Chapel Ave\, Ellicott City\, MD 21043
+DESCRIPTION:대예배실\, 유튜브
+URL:https://bakcine1-boop.github.io/bethanykumc/news/#events
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-20270103-new-year-combined-worship-with-communion@bethanykumc.org
+DTSTAMP:20261227T094108Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:신년예배\, 연합예배
+LOCATION:8971 Chapel Ave\, Ellicott City\, MD 21043
+DESCRIPTION:성찬식\, 세례식\, 새가족 환영
+URL:https://bakcine1-boop.github.io/bethanykumc/news/#events
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-20270104-new-year-special-dawn-prayer@bethanykumc.org
+DTSTAMP:20261227T094108Z
+DTSTART;TZID=America/New_York:20270104T060000
+DURATION:PT1H
+SUMMARY:신년 특별 새벽기도회
+RRULE:FREQ=DAILY;COUNT=6
+LOCATION:8971 Chapel Ave\, Ellicott City\, MD 21043
+URL:https://bakcine1-boop.github.io/bethanykumc/news/#events
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-20270124-all-church-small-group-gathering@bethanykumc.org
+DTSTAMP:20261227T094108Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:연합속회
+LOCATION:8971 Chapel Ave\, Ellicott City\, MD 21043
+URL:https://bakcine1-boop.github.io/bethanykumc/news/#events
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-20270131-annual-congregational-meeting-birthday-c@bethanykumc.org
+DTSTAMP:20261227T094108Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:교인총회\, 생일 축하
+LOCATION:8971 Chapel Ave\, Ellicott City\, MD 21043
+URL:https://bakcine1-boop.github.io/bethanykumc/news/#events
+END:VEVENT
+END:VCALENDAR

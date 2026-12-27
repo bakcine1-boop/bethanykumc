@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>오시는 길 · 베다니 한인연합감리교회</title>
+<link rel="canonical" href="https://bakcine1-boop.github.io/bethanykumc/way3d/">
+<meta name="robots" content="noindex">
+<meta name="description" content="US 29 길 끝에서 우회전 세 번. 베다니 한인연합감리교회 가는 길을 3D 지도로 미리 따라가 보세요.">
+<meta property="og:title" content="오시는 길 · 베다니 한인연합감리교회">
+<meta property="og:description" content="US 29 길 끝에서 우회전 세 번. 8971 Chapel Ave, Ellicott City, MD 21043">
+<meta property="og:image" content="https://bakcine1-boop.github.io/bethanykumc/way3d/img/og-way.jpg">
+<meta name="theme-color" content="#1E5B57">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="way.css?v=1227d">
+<style>
+  html, body { margin: 0; height: 100%; background: #cfdfe8; font-family: Pretendard, "Pretendard Variable", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Segoe UI", sans-serif; }
+  #way { width: 100%; height: 100vh; height: 100dvh; }
+  noscript { display: block; padding: 24px; }
+</style>
+</head>
+<body>
+<h1 class="bw-sr">베다니 한인연합감리교회 오시는 길</h1>
+<main id="way"></main>
+<noscript><h1>베다니 한인연합감리교회 오시는 길</h1><p>US 29 North 끝 신호등에서 Rogers Ave로 우회전, 첫 번째 오른쪽 길 Chapel Ave로 우회전, Old Frederick Rd를 지나 바로 오른쪽 교회 진입로로 우회전하세요. 8971 Chapel Ave, Ellicott City, MD 21043, (410) 979-0691</p></noscript>
+<script src="way3d.js?v=1227d"></script>
+<script>
+(function () {
+  // 주소 뒤에 붙이는 값
+  // ?lang=ko|en  ?start=baltimore|washington|columbia|bwi|frederick  ?open=1(바로 3D)  ?step=parking  ?pano=360영상주소  ?real=1(드론 3D 버튼 표시)
+  var q = new URLSearchParams(location.search), lang = q.get('lang') === 'en' ? 'en' : 'ko', inFrame = window.parent !== window;
+  document.documentElement.lang = lang;
+  if (lang === 'en') { document.title = 'Directions · Bethany Korean UMC'; document.querySelector('h1').textContent = 'Directions to Bethany Korean UMC'; document.querySelector('meta[name=description]').content = 'At the end of US 29, three right turns. Follow the way to Bethany Korean UMC in 3D.'; }
+  var root = document.getElementById('way'); if (inFrame) root.dataset.embed = '1';
+  var way = window.BethanyWay.mount(root, { lang: lang, base: './', start: q.get('start'), autoload: q.get('open') === '1', pano: q.get('pano') || undefined, real: q.get('real') === '1' });
+  if (q.get('step')) { var n = 0, w = setInterval(function () { if (way.stage && way.stage.ready > 1 || ++n > 200) { clearInterval(w); way.goto(q.get('step')); } }, 200); }
+  window.way = way;
+})();
+</script>
+</body>
+</html>

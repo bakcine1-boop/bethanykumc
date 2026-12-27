@@ -1,0 +1,135 @@
+[
+  {
+    "id": "overview",
+    "title": {
+      "ko": "US 29 길 끝에서, 우회전 세 번",
+      "en": "At the end of US 29, three right turns."
+    },
+    "text": {
+      "ko": "어디에서 오시든 마지막 길은 같습니다. US 29 북쪽 끝에서 로저스 애비뉴, 채플 애비뉴, 교회 진입로 순서로 우회전하세요. 출발지를 고르면 길을 그려 드립니다.",
+      "en": "Wherever you start, the last mile is the same: right on Rogers Ave, right on Chapel Ave, then right into our driveway. Pick a starting point to see your route."
+    },
+    "dist": {
+      "ko": "",
+      "en": ""
+    },
+    "still": "img/poster-wide.webp",
+    "still_en": "img/poster-wide-en.webp",
+    "lat": 39.30174,
+    "lng": -76.82265
+  },
+  {
+    "id": "us29",
+    "title": {
+      "ko": "US 29 끝, 신호등에서 우회전",
+      "en": "Turn right at the light where US 29 ends"
+    },
+    "text": {
+      "ko": "US 29 북쪽(North) 방향으로 끝까지 올라오시면 로저스 애비뉴(Rogers Ave)와 만나는 신호등이 나옵니다. 오른쪽 차로로 우회전하세요. 첫 번째 우회전입니다.",
+      "en": "Stay on US 29 North until it ends at the traffic light at Rogers Ave. Keep to the right lane and turn right. That is turn number one."
+    },
+    "dist": {
+      "ko": "교회까지 약 0.3마일",
+      "en": "About 0.3 mile to go"
+    },
+    "still": "img/step1.webp",
+    "still_en": "img/step1-en.webp",
+    "lat": 39.302721,
+    "lng": -76.824143
+  },
+  {
+    "id": "rogers",
+    "title": {
+      "ko": "로저스 애비뉴에서 첫 번째 오른쪽 길",
+      "en": "Take the first right off Rogers Ave"
+    },
+    "text": {
+      "ko": "로저스 애비뉴를 약 0.2마일(300m) 가시면 오른쪽 첫 길이 채플 애비뉴(Chapel Ave)입니다. 금방 나오니 속도를 줄여 주세요. 두 번째 우회전입니다.",
+      "en": "Follow Rogers Ave for about 0.2 mile. Chapel Ave is the first road on your right, and it comes up fast. That is turn number two."
+    },
+    "dist": {
+      "ko": "로저스 애비뉴로 약 0.2마일(300m)",
+      "en": "About 0.2 mile on Rogers Ave"
+    },
+    "still": "img/step2.webp",
+    "still_en": "img/step2-en.webp",
+    "lat": 39.302476,
+    "lng": -76.821002
+  },
+  {
+    "id": "chapel",
+    "title": {
+      "ko": "올드 프레더릭 로드를 지나 바로 오른쪽",
+      "en": "Cross Old Frederick Rd, then turn right"
+    },
+    "text": {
+      "ko": "채플 애비뉴에서 올드 프레더릭 로드(Old Frederick Rd)를 건너면 바로 오른쪽이 교회 진입로입니다. 세 번째, 마지막 우회전입니다.",
+      "en": "On Chapel Ave, go straight across Old Frederick Rd. Our driveway is the very next right. That is turn number three, and your last."
+    },
+    "dist": {
+      "ko": "채플 애비뉴로 약 100m",
+      "en": "About 100 yards on Chapel Ave"
+    },
+    "still": "img/step3.webp",
+    "still_en": "img/step3-en.webp",
+    "lat": 39.301813,
+    "lng": -76.821524
+  },
+  {
+    "id": "parking",
+    "title": {
+      "ko": "교회 바로 앞 주차장",
+      "en": "Park right in front of the church"
+    },
+    "text": {
+      "ko": "진입로 오른쪽이 주차장입니다. 장애인 주차 두 칸은 현관으로 이어지는 보행로 바로 앞에 있습니다.",
+      "en": "The parking lot is on the right side of the driveway. Two accessible spaces are directly across from the walkway to the front door."
+    },
+    "dist": {
+      "ko": "주차장에서 현관까지 약 30m",
+      "en": "About 100 feet from the lot to the door"
+    },
+    "still": "img/step4.webp",
+    "still_en": "img/step4-en.webp",
+    "lat": 39.301992,
+    "lng": -76.822348
+  },
+  {
+    "id": "door",
+    "title": {
+      "ko": "첨탑 옆 흰 박공 아래가 현관",
+      "en": "The front door is under the white gable"
+    },
+    "text": {
+      "ko": "보행로를 따라 걸어오시면 녹색 첨탑 옆 흰 박공 아래가 현관입니다. 왼쪽으로 한반도 모양의 정원이 보입니다.",
+      "en": "Follow the walkway to the white gable beside the green steeple. The garden on your left is shaped like the Korean Peninsula."
+    },
+    "dist": {
+      "ko": "",
+      "en": ""
+    },
+    "still": "img/step5.webp",
+    "still_en": "img/step5-en.webp",
+    "lat": 39.301738,
+    "lng": -76.822655
+  },
+  {
+    "id": "inside",
+    "title": {
+      "ko": "예배당에서 뵙겠습니다",
+      "en": "We will see you inside"
+    },
+    "text": {
+      "ko": "대예배실 이름은 웨슬리 채플(Wesley Chapel)입니다. 오시기 전에 360° 예배 영상으로 예배당을 먼저 둘러보세요.",
+      "en": "Our main sanctuary is called Wesley Chapel. Take a look around in our 360° worship video before you visit."
+    },
+    "dist": {
+      "ko": "",
+      "en": ""
+    },
+    "still": "img/step5.webp",
+    "still_en": "img/step5-en.webp",
+    "lat": 39.301767,
+    "lng": -76.822743
+  }
+]
